@@ -1,5 +1,9 @@
 # EDITH
 
+An accessibility prototype for blind and low-vision pedestrians. It ranks camera observations by risk and speaks one prioritized alert at a time.
+
+![EDITH interface running locally](preview.jpg)
+
 EDITH is an audio-first, risk-prioritized environmental awareness assistant for blind and low-vision pedestrians.
 
 It is deliberately not an image-captioning interface. A real multimodal vision model provides structured scene perception, then local application logic decides what deserves the user's attention:
