@@ -2,7 +2,7 @@
 
 An accessibility prototype for blind and low-vision pedestrians. It ranks camera observations by risk and speaks one prioritized alert at a time.
 
-[Try the interactive example and watch the walkthrough](https://nikhiljogesh.vercel.app/#EDITH)
+[Watch the walkthrough](https://nikhiljogesh.vercel.app/#EDITH)
 
 ![EDITH interface running locally](preview.jpg)
 
